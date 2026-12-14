@@ -1,16 +1,31 @@
-# Diseño y animación 3D — Cowboys
+# Cowboys, diseño y animación 3D
 
 [![Tecnologías](https://skillicons.dev/icons?i=blender,ai)](https://skillicons.dev)
 
 Diseño de personajes cyborg-cowboy de principio a fin: identidad visual, historia, modelado, texturizado, rigging y animación 3D.
 
-![Diseño y animación 3D — Cowboys](render-personaje-3d.png)
+![Render final del personaje](docs/render.jpg)
 
 ## Qué hace
 
 - Design Book con la identidad visual del personaje.
 - Historia «Salvaje y Mecánico Oeste», con una ficha por personaje.
 - Model sheet y render final del personaje en 3D.
+
+## Del boceto al 3D
+
+Cada práctica del Design Book es un paso del mismo personaje:
+
+| | | |
+|---|---|---|
+| ![Boceto](docs/boceto.jpg) | ![Entintado](docs/entintado.jpg) | ![Pintura digital](docs/pintura.jpg) |
+| Boceto | Entintado | Pintura digital |
+| ![Personaje modelado en Blender](docs/modelado.jpg) | ![Personaje texturizado](docs/texturas.jpg) | ![Escenario del saloon con texturas](docs/escenario.jpg) |
+| Modelado | Texturas del personaje | Escenario |
+
+El model sheet fija cómo se ve de frente, en pose y de perfil, para modelarlo después:
+
+![Model sheet del personaje](docs/model-sheet.jpg)
 
 ## Contenido
 
@@ -20,6 +35,7 @@ Diseño de personajes cyborg-cowboy de principio a fin: identidad visual, histor
 | `Diseno-de-personajes/` | Arquetipos, historia y fichas de personajes |
 | `modelsheet.png` | Model sheet del personaje |
 | `render-personaje-3d.png` | Render final |
+| `docs/` | Imágenes del README, sacadas del Design Book |
 
 > Los ficheros 3D pesados (`.blend`) y los vídeos no están subidos por el límite de tamaño de GitHub; disponibles bajo petición.
 
