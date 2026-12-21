@@ -32,6 +32,12 @@ Y después, en 3D con Blender:
 | ![Personaje modelado en Blender](docs/modelado.jpg) | ![Personaje texturizado](docs/texturas.jpg) | ![Escenario del saloon con texturas](docs/escenario.jpg) |
 | Modelado | Texturas del personaje | Escenario |
 
+## La animación
+
+[![El personaje en el saloon](docs/animacion.gif)](animacion.mp4)
+
+El personaje, con su rigging, dentro del saloon. El [vídeo completo](animacion.mp4) dura un minuto y no tiene sonido.
+
 ## Contenido
 
 | Fichero | Qué es |
@@ -40,9 +46,10 @@ Y después, en 3D con Blender:
 | `Diseno-de-personajes/` | Arquetipos, historia y fichas de personajes |
 | `modelsheet.png` | Model sheet del personaje |
 | `render-personaje-3d.png` | Render final |
-| `docs/` | Imágenes del README: páginas del Design Book y copias ligeras de `modelsheet.png` y `render-personaje-3d.png` |
+| `animacion.mp4` | Animación final en el saloon |
+| `docs/` | Imágenes del README: páginas del Design Book y copias ligeras de `modelsheet.png` y `render-personaje-3d.png`, y un fragmento de la animación |
 
-> Los ficheros 3D pesados (`.blend`) y los vídeos no están subidos por el límite de tamaño de GitHub; disponibles bajo petición.
+> Los ficheros 3D pesados (`.blend`) no están subidos por el límite de tamaño de GitHub; disponibles bajo petición.
 
 ---
 
